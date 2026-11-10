@@ -400,6 +400,36 @@
           <article class="project-card reveal" data-category="llm">
             <div class="card-top">
               <span class="card-cat">LLM &amp; Agents</span>
+              <span class="card-metric">4 reads · 4 writes</span>
+              <span class="card-metric-label">every write pauses for human approval</span>
+            </div>
+            <div class="card-body">
+              <h3>Tracker Chat</h3>
+              <p class="card-sub">LangGraph agent over two MCP servers</p>
+              <p>A chat agent that tracks job applications and daily habits. It can read freely but never writes without you.</p>
+              <ul class="tags" aria-label="Technologies"><li>LangGraph</li><li>MCP</li><li>FastAPI</li><li>Docker</li></ul>
+              <div class="card-actions">
+                <button class="details-btn" type="button">See details</button>
+                <a href="https://github.com/aarshdesai-ds/application-habit-tracker" target="_blank" rel="noopener" aria-label="Tracker Chat code on GitHub">Code →</a>
+              </div>
+            </div>
+            <template>
+              <h3>Tracker Chat</h3>
+              <p class="dialog-sub">LangGraph chat agent over two MCP servers, with human approval for every write</p>
+              <ul class="metrics">
+                <li>Two MCP servers, habit-check and job-tracker, connected through langchain-mcp-adapters</li>
+                <li><strong>Four read tools</strong> run instantly; <strong>four write tools</strong> pause with <code>interrupt()</code> for human approval</li>
+                <li>Tracks applications across six statuses: applied, OA, interview, offer, rejected and withdrawn</li>
+                <li>Guardrails in code: the graph stops after 12 tool steps, plus a password gate, delayed wrong attempts and an hourly message limit</li>
+                <li>FastAPI and SQLite, packaged with Docker and deployed on Render</li>
+              </ul>
+              <a class="btn btn-primary" href="https://github.com/aarshdesai-ds/application-habit-tracker" target="_blank" rel="noopener">View code on GitHub</a>
+            </template>
+          </article>
+
+          <article class="project-card reveal" data-category="llm">
+            <div class="card-top">
+              <span class="card-cat">LLM &amp; Agents</span>
               <span class="card-metric">50% → 0%</span>
               <span class="card-metric-label">unsafe-reply rate</span>
             </div>
