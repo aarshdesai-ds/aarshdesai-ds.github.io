@@ -206,7 +206,7 @@
               <ul class="tags" aria-label="Technologies"><li>Google ADK</li><li>Gemini</li><li>MCP</li><li>FastAPI</li></ul>
               <div class="card-actions">
                 <button class="details-btn" type="button">See results</button>
-                <a href="https://github.com/aarshdesai-ds/nyc-repairs-desk" target="_blank" rel="noopener" aria-label="NYC Repairs Desk code on GitHub">Code →</a>
+                <span class="card-links"><a href="https://nyc-repairs-desk.fly.dev/" target="_blank" rel="noopener" aria-label="NYC Repairs Desk live app (login required)">Live app →</a><a href="https://github.com/aarshdesai-ds/nyc-repairs-desk" target="_blank" rel="noopener" aria-label="NYC Repairs Desk code on GitHub">Code →</a></span>
               </div>
             </div>
             <template>
@@ -218,9 +218,12 @@
                 <li>Intake fully correct on <strong>58 of 60 → 60 of 60</strong> messages; tenant chats passed <strong>11 of 12 → 17 of 17</strong>; false promises <strong>2 of 14 → 0 of 19</strong> replies</li>
                 <li>Manager's assistant (7 MCP tools, no approve tool) scored on what the database holds afterwards: <strong>9 of 10 → 11 of 11</strong> chats</li>
                 <li>Deadline rules match the city's own dates on <strong>1,864 of 1,880</strong> real violation notices (99.1%)</li>
-                <li><strong>626</strong> offline tests; <strong>317 of 318</strong> planted bugs caught. FastAPI, SQLite, Docker, CI and Fly.io setup</li>
+                <li><strong>626</strong> offline tests; <strong>317 of 318</strong> planted bugs caught. FastAPI, SQLite, Docker and CI, deployed on Fly.io</li>
               </ul>
-              <a class="btn btn-primary" href="https://github.com/aarshdesai-ds/nyc-repairs-desk" target="_blank" rel="noopener">View code on GitHub</a>
+              <div class="dialog-actions">
+                <a class="btn btn-primary" href="https://nyc-repairs-desk.fly.dev/" target="_blank" rel="noopener">Open live app (login required)</a>
+                <a class="btn btn-outline" href="https://github.com/aarshdesai-ds/nyc-repairs-desk" target="_blank" rel="noopener">View code on GitHub</a>
+              </div>
             </template>
           </article>
 

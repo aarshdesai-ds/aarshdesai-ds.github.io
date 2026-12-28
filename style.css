@@ -370,6 +370,8 @@ main { margin-left: var(--side-w); }
 .details-btn:hover { transform: translateY(-2px); }
 .card-actions a { font-weight: 600; font-size: 0.92rem; text-decoration: none; }
 .card-actions a:hover { text-decoration: underline; }
+.card-links { display: flex; gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+.dialog-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* More projects */
 .more-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0; }
